@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- Le dice al navegador que estamos usando HTML5 -->
+
+<html lang="es">
+<!-- Elemento raíz del documento. lang="es" indica que está en español -->
+
+<head>
+<meta charset="UTF-8">
+<!-- Permite usar acentos, ñ, símbolos, etc. -->
+
+<title>El Ñoi</title>
+<!-- Título que aparece en la pestaña del navegador -->
+
+<style>
+/* ===== CSS INTERNO ===== */
+/* Todo lo que está aquí adentro es diseño */
+
+    body{
+        background-color:#ffffffe9; /* rojo oscuro 90s */
+        color:#000000; /* Texto verde fosforescente */
+        font-family:"Comic Sans MS", cursive; /* Tipografía noventera obligatoria */
+        text-align:center; /* Centra el texto */
+        margin:0; /* Quita márgenes por defecto del navegador */
+        padding:0; /* Quita espacio interno por defecto */
+    }
+
+    h1{
+        font-size:50px; /* Tamaño grande para el Que lo que chavos */
+        text-shadow: 3px 3px #000000; /* Sombra rosa tipo efecto viejo internet */
+        margin-top:50px; /* Espacio arriba del título */
+    }
+
+    .box{
+        border:5px dashed #000000; /* Borde punteado rosa */
+        margin:40px auto; /* Espacio exterior y centrado automático */
+        padding:20px; /* Espacio interno */
+        width:70%; /* Ancho del contenedor */
+        background-color:#7b2b2b; /* Fondo negro dentro del cuadro */
+    }
+
+    .blink{
+        animation: blink 1s infinite; 
+        /* Aplica animación llamada "blink" cada 1 segundo en loop infinito */
+    }
+
+    @keyframes blink{
+        /* Definimos cómo funciona la animación */
+        0%{opacity:1;}   /* Visible */
+        50%{opacity:0;}  /* Invisible */
+        100%{opacity:1;} /* Visible otra vez */
+    }
+
+    footer{
+        margin-top:40px; /* Espacio arriba del footer */
+        font-size:14px; /* Texto más pequeño */
+    }
+
+</style>
+
+</head>
+
+<body>
+<!-- Aquí empieza el contenido visible de la página -->
+
+<marquee behavior="alternate" scrollamount="10">
+<!-- Texto que se mueve (etiqueta obsoleta, perfecta para estética 90s) -->
+✨ Todo sobre tatuajes y diseño✨
+</marquee>
+
+<h1 class="blink">GROTESKTATTOOS</h1>
+<!-- Título principal con clase "blink" para que parpadee -->
+
+<div class="box">
+    <!-- Contenedor con borde y fondo negro -->
+    <p>Esta página fue creada como un banco de imagenes acerca del mundo del tatuajes.</p>
+    <p>Inkspirate.</p>
+    <p>Blackworck/Neotribal</p>
+</div>
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExdGliaTBjdXBrbGphbmdrc2x0aHl2bjFybjU2MGNhcnRsNXAycGRrOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/zCHnEV6OQXQoZKEabT/giphy.gif"
+alt="GIF divertido"
+width="300">
+
+<marquee direction="right" scrollamount="6">
+<!-- Otro texto desplazándose hacia la derecha -->
+Tatúate perro</marquee>
+
+<footer>
+    <!-- Pie de página -->
+   @GroteskTattoos
+</footer>
+
+</body>
+</html>
